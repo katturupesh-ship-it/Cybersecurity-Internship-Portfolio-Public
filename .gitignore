@@ -1,0 +1,64 @@
+# Operating System & Editor Files
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Temporary & Backup Files
+*.tmp
+*.temp
+*.bak
+*.orig
+*.log
+
+# Secrets, Credentials & Environment Variables
+.env
+.env.*
+*.pem
+*.key
+*.crt
+*.cer
+*.pfx
+*.p12
+*.kdbx
+*.ovpn
+*credentials*
+*secret*
+*token*
+id_rsa*
+id_ed25519*
+
+# Virtual Machine Disks, Snapshots & Large Binaries
+*.vdi
+*.vmdk
+*.vhd
+*.vhdx
+*.ova
+*.ovf
+*.iso
+*.img
+*.vbox
+*.vbox-prev
+*.sav
+*.vmem
+*.nvram
+
+# Packet Captures & Raw Scan Dumps (add only reviewed/sanitized artifacts explicitly)
+*.pcap
+*.pcapng
+*.cap
+
+# Python / Script Artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Personal / Sensitive Documents (keep private unless explicitly reviewed & redacted)
+*offer_letter*
+*Offer_Letter*
