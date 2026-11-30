@@ -16,7 +16,7 @@ A structured, evidence-driven portfolio documenting cybersecurity internship mil
 | — | Network Diagnostics (Sanitized Evidence) | [02-Network-Diagnostics](./02-Network-Diagnostics/README.md) | `IN PROGRESS` | Sanitized client diagnostics & 7 redacted PNGs prepared for review |
 | 3 | Virtual Lab Setup (Kali Linux on VirtualBox) | [03-Virtual-Lab-Setup](./03-Virtual-Lab-Setup/README.md) | `PENDING EVIDENCE` | Sanitized system & NAT outputs verified; VirtualBox UI screenshots (`01`, `02`) & snapshot pending |
 | 4 | Networking & Reconnaissance | [04-Networking-Reconnaissance](./04-Networking-Reconnaissance/README.md) | `PENDING EVIDENCE` | Sanitized diagnostics PDF report & README added; raw screenshots for PDF-only checks pending |
-| 5 | Penetration Testing Simulation | [05-Penetration-Testing-Simulation](./05-Penetration-Testing-Simulation/README.md) | `NOT STARTED` | Pending isolated lab & authorized simulation |
+| 5 | Penetration Testing Simulation | [05-Penetration-Testing-Simulation](./05-Penetration-Testing-Simulation/README.md) | `COMPLETED` | Sanitized Nmap, DIRB, and Metasploit simulation documentation & 4 redacted PNGs |
 | 6 | OSINT Investigation | [06-OSINT-Investigation](./06-OSINT-Investigation/README.md) | `NOT STARTED` | Pending authorized OSINT exercise |
 | 7 | Web Application Audit | [07-Web-Application-Audit](./07-Web-Application-Audit/README.md) | `NOT STARTED` | Pending authorized web audit exercise |
 | 8 | Final Vulnerability Report | [08-Final-Vulnerability-Report](./08-Final-Vulnerability-Report/README.md) | `NOT STARTED` | Pending consolidated findings & remediation summary |
@@ -74,7 +74,16 @@ Cybersecurity-Internship-Portfolio/
 │   ├── screenshots/
 │   └── notes/
 ├── 05-Penetration-Testing-Simulation/
-│   └── README.md
+│   ├── README.md
+│   ├── evidence/
+│   │   ├── 01-nmap-port-service-os-scan.png
+│   │   ├── 02-dirb-cgi-bin-enumeration.png
+│   │   ├── 03-metasploit-shellshock-modules.png
+│   │   └── 04-metasploit-no-session-outcome.png
+│   ├── reports/
+│   │   └── penetration_testing_simulation_report.md
+│   └── screenshots/
+│       └── README.md
 ├── 06-OSINT-Investigation/
 │   └── README.md
 ├── 07-Web-Application-Audit/
